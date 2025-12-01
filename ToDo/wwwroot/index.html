@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>ToDo Prototípus</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>ToDoList</h1>
+
+    <form id="new-task-form">
+        <input type="text" id="new-title" placeholder="Új feladat hozzáadása" style="width: 300px;" required>
+        <input type="date" id="new-due-date" onfocus="setMinDate()" required>
+        <button type="submit">Hozzáad</button>
+    </form>
+
+    <hr>
+
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 5%;">Kész</th>
+                <th style="width: 40%;">Feladat</th>
+                <th style="width: 20%;">Határidő</th>
+                <th style="width: 35%;">Műveletek</th>
+            </tr>
+        </thead>
+        <tbody id="task-table-body">
+        </tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+</html>
